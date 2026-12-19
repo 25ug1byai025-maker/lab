@@ -1,301 +1,388 @@
-# PROBABILITY AND STATISTICS FOR MACHINE LEARNING
-## 1BMATAI301 | Discrete & Continuous Probability Distributions
+# 📊 Probability and Statistics for Machine Learning
 
-**Academic Project | Artificial Intelligence and Machine Learning | Semester III**
+### 1BMATAI301 | Statistical Analysis, Probability Distributions & Visualization
+
+\<p align="center">
+&#x20; \<strong>Academic Laboratory Project\</strong>\<br>
+&#x20; Artificial Intelligence and Machine Learning | Semester III
+\</p>
 
 ---
 
-## 1. Project Overview
+## 📌 1. Project Overview
 
-This repository contains interactive web-based applications developed as part of the undergraduate laboratory coursework for Probability and Statistics for Machine Learning.
+This repository contains a collection of laboratory programs, interactive web applications, and Jupyter Notebook implementations developed as part of the **Probability and Statistics for Machine Learning** coursework.
 
-The project focuses on implementing and understanding probability distributions through mathematical computations, parameter-based calculations, statistical measures, and graphical visualizations.
+The project focuses on understanding and implementing fundamental statistical concepts, probability distributions, mathematical computations, and data visualization techniques through practical programming exercises.
 
-The applications allow students to modify input parameters, calculate probability values, examine distribution patterns, and interpret the results through practical examples related to quality control, monitoring systems, and engineering applications.
+It includes interactive web-based applications for exploring discrete and continuous probability distributions, calculating statistical measures, solving probability problems, and visualizing distribution behaviour.
 
-The project covers both **discrete and continuous probability distributions**, connecting theoretical statistical concepts with practical programming implementation.
+The repository also contains Jupyter Notebook exercises that provide practical exposure to statistical programming and mathematical problem-solving.
 
-## 2. Project Objectives
+## 🎯 2. Project Objectives
 
-- Understand the mathematical foundations of probability distributions.
-- Implement probability models using JavaScript.
-- Perform calculations using Probability Mass Functions (PMF) and Cumulative Distribution Functions (CDF).
+- Understand the mathematical foundations of probability and statistics.
+- Study discrete and continuous random variables.
+- Implement probability distributions using JavaScript and Python.
+- Calculate Probability Mass Functions (PMF) and Cumulative Distribution Functions (CDF).
 - Compute statistical measures such as mean, variance, and standard deviation.
-- Visualize probability distributions through interactive graphs.
-- Study the influence of changing parameters on probability outcomes.
-- Apply statistical concepts to practical engineering and machine learning scenarios.
+- Apply the Normal Distribution and Central Limit Theorem.
+- Visualize probability distributions using interactive graphs.
+- Solve practical statistical problems related to engineering and quality control.
+- Develop programming and analytical skills relevant to Artificial Intelligence and Machine Learning.
 
-## 3. Modules and Features
+## 🚀 3. Interactive Web Applications
+
+The repository contains two major interactive HTML applications.
 
 ### A. Discrete Probability Distributions
 
-Implemented in `index1.html`.
+**File:** `index1.html`
 
-This application provides interactive calculators for three discrete probability distributions.
+An interactive application for understanding and analysing discrete probability distributions.
+
+**Implemented distributions:**
 
 **1. Binomial Distribution**
 
 Models the number of successes in a fixed number of independent trials.
 
 Features:
-- Input parameters: Number of trials (n), success probability (p), and required outcome (k).
-- Calculation of PMF and CDF.
-- Calculation of complementary probability P(X > k).
-- Statistical measures: Mean, variance, standard deviation, second moment, and skewness.
-- Graphical representation of the probability distribution.
-- Visualization of the mean using a reference line.
+
+- Input parameters: Number of trials (n), success probability (p), and number of successes (k).
+- Probability Mass Function (PMF) calculation.
+- Cumulative Distribution Function (CDF) calculation.
+- Upper-tail probability calculation.
+- Mean, variance, and standard deviation.
+- Second moment and skewness.
+- Interactive probability distribution graph.
+- Reset and calculation functionality.
 
 **2. Poisson Distribution**
 
 Models the number of events occurring within a specified interval at a known average rate.
 
 Features:
-- Input parameter: Average event rate (λ).
-- Calculation of exact and cumulative probabilities.
-- Calculation of complementary probability.
-- Statistical measures and probability distribution visualization.
+
+- Average event rate (λ) as an input parameter.
+- Exact probability calculation.
+- Cumulative probability calculation.
+- Complementary probability calculation.
+- Statistical measures.
+- Distribution visualization.
 - Comparison of distributions for different λ values.
 
 **3. Geometric Distribution**
 
-Models the number of independent trials required to obtain the first success.
+Models the number of independent trials required to achieve the first success.
 
 Features:
+
 - Input parameters: Success probability (p) and trial number (k).
-- Calculation of exact probability P(X = k).
-- Calculation of cumulative and upper-tail probabilities.
-- Statistical measures including mean, variance, standard deviation, second moment, and skewness.
-- Comparison of probabilities for the first, second, and third attempts.
+- Exact probability calculation.
+- Cumulative and upper-tail probabilities.
+- Mean, variance, and standard deviation.
+- Second moment and skewness.
+- Comparison of probabilities across different attempts.
+
+**Additional functionality:**
+
+- Interactive navigation between distributions.
+- Laboratory exercise section.
+- Parameter validation.
+- Graphical representation using HTML Canvas.
 
 ### B. Continuous Probability Distributions
 
-Implemented in `probability_distributions_interactive_app.html`.
+**File:** `index2.html`
 
-This application focuses on continuous probability models and their engineering applications.
+An interactive statistical analysis application designed to solve continuous probability problems and demonstrate engineering applications.
+
+**Implemented modules:**
 
 **1. Normal Distribution**
 
 Provides an interactive probability solver using the mean (μ) and standard deviation (σ).
 
 Features:
-- Calculation of probabilities between two values.
-- Calculation of probabilities below or above a specified value.
-- Calculation of probabilities outside a given interval.
-- Conversion of observations into Z-scores.
-- Step-by-step solutions using the Z-table method.
-- Graphical representation of the normal curve and probability regions.
+
+- Probability between two values.
+- Probability below a specified value.
+- Probability above a specified value.
+- Probability outside a given interval.
+- Z-score calculation.
+- Normal CDF-based probability calculations.
+- Step-by-step Z-table method.
+- Interactive normal distribution curve.
+- Visualization of probability regions.
 
 **2. Exponential Distribution**
 
-Models the waiting time between consecutive events under a constant-rate Poisson process.
+Models waiting times between consecutive events under a constant-rate Poisson process.
 
 Features:
-- Input of arrival rate (λ) and time intervals.
-- Calculation of cumulative and survival probabilities.
-- Calculation of mean and variance.
-- Conditional probability calculations.
-- Visualization of the exponential probability density curve.
+
+- Arrival rate (λ) input.
+- Time interval-based probability calculations.
+- Exponential probability density visualization.
+- Cumulative probability calculations.
+- Survival probability calculations.
+- Mean and variance calculations.
+- Conditional probability analysis.
 
 **3. Manufacturing Quality Control**
 
-Applies the normal distribution to a shaft-diameter quality-control problem.
+Applies normal probability concepts to a manufacturing shaft-diameter problem.
 
 Features:
-- Input of target diameter and process mean.
-- Input of process variance and specification limits.
-- Calculation of standard deviation.
-- Probability of products falling within acceptable limits.
-- Probability of measurements falling below or above specification limits.
-- Estimation of the expected defective percentage.
+
+- Target diameter and process mean inputs.
+- Process variance and specification limits.
+- Standard deviation calculation.
+- Probability of measurements within acceptable limits.
+- Probability of measurements outside specification limits.
+- Expected defective percentage.
 - Graphical visualization of acceptable and defective regions.
 
-## 4. Mathematical Concepts
+**4. Central Limit Theorem (CLT)**
 
-The applications demonstrate the following probability models.
+An additional module demonstrating the Central Limit Theorem and its role in statistical analysis.
 
-### Discrete Distributions
+The application includes a dedicated CLT interface for exploring the concept of sampling distributions.
+
+**Additional functionality:**
+
+- Interactive dashboard.
+- Multiple statistical analysis modules.
+- Parameter-based calculations.
+- Formula and Z-table methodology.
+- Graphical probability representations.
+- Responsive interface.
+
+## 📐 4. Mathematical Concepts
+
+The applications demonstrate important mathematical concepts used in probability and statistical analysis.
+
+### Discrete Probability Distributions
 
 **Binomial Distribution**
 
-For X ~ Binomial(n, p):
+For (X \sim Binomial(n,p)):
 
-- PMF: P(X = k) = C(n,k) pᵏ (1-p)ⁿ⁻ᵏ
-- Mean: E[X] = np
-- Variance: Var(X) = np(1-p)
-- Standard deviation: σ = √(np(1-p))
+- PMF: (P(X=k)=\binom{n}{k}p^k(1-p)^{n-k})
+- Mean: (E[X]=np)
+- Variance: (Var(X)=np(1-p))
+- Standard deviation: (\sigma=\sqrt{np(1-p)})
 
 **Poisson Distribution**
 
-For X ~ Poisson(λ):
+For (X \sim Poisson(\lambda)):
 
-- PMF: P(X = k) = (e⁻λ λᵏ) / k!
-- Mean: E[X] = λ
-- Variance: Var(X) = λ
+- PMF: (P(X=k)=\frac{e^{-\lambda}\lambda^k}{k!})
+- Mean: (E[X]=\lambda)
+- Variance: (Var(X)=\lambda)
 
 **Geometric Distribution**
 
-For X representing the trial number on which the first success occurs:
+For the trial number on which the first success occurs:
 
-- PMF: P(X = k) = (1-p)ᵏ⁻¹ p
-- Mean: E[X] = 1/p
-- Variance: Var(X) = (1-p)/p²
+- PMF: (P(X=k)=(1-p)^{k-1}p)
+- Mean: (E[X]=\frac{1}{p})
+- Variance: (Var(X)=\frac{1-p}{p^2})
 
-### Continuous Distributions
+### Continuous Probability Distributions
 
 **Normal Distribution**
 
-For X ~ N(μ, σ²):
+For (X \sim N(\mu,\sigma^2)):
 
-- Standardization: Z = (X-μ)/σ
-- Probability between two values: P(a ≤ X ≤ b) = Φ(zᵦ) - Φ(zₐ)
+- Standardization: (Z=\frac{X-\mu}{\sigma})
+- Probability between two values:
+
+  (P(a\leq X\leq b)=\Phi(z_b)-\Phi(z_a))
 
 **Exponential Distribution**
 
 For an exponential random variable with rate λ:
 
-- Probability density: f(t) = λe⁻λᵗ, t ≥ 0
-- Cumulative probability: P(T ≤ t) = 1-e⁻λᵗ
-- Survival probability: P(T > t) = e⁻λᵗ
-- Mean: E[T] = 1/λ
-- Variance: Var(T) = 1/λ²
+- PDF: (f(t)=\lambda e^{-\lambda t},\ t\geq0)
+- CDF: (P(T\leq t)=1-e^{-\lambda t})
+- Survival probability: (P(T>t)=e^{-\lambda t})
+- Mean: (E[T]=\frac{1}{\lambda})
+- Variance: (Var(T)=\frac{1}{\lambda^2})
 
-## 5. Technologies Used
+**Central Limit Theorem**
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Structure and content of the applications |
-| CSS3 | Styling, layouts, and responsive design |
-| JavaScript | Probability calculations, input validation, and interactive functionality |
-| HTML Canvas API | Graphical representation of discrete distributions |
-| SVG | Rendering continuous probability curves |
-| Jupyter Notebook | Laboratory exercises and programming practice |
-| Git and GitHub | Version control and source-code management |
-| Visual Studio Code | Development environment |
+For independent and identically distributed random variables with population mean μ and finite variance σ², the sampling distribution of the sample mean approaches a normal distribution as the sample size increases.
 
-## 6. Repository Structure
+[
+\bar X \approx N\left(\mu,\frac{\sigma^2}{n}\right)
+]
 
-The repository contains the following files:
+## 🛠️ 5. Technologies Used
+
+| Technology         | Purpose                                                |
+| ------------------ | ------------------------------------------------------ |
+| HTML5              | Structure of interactive web applications              |
+| CSS3               | Styling, layouts, and responsive interfaces            |
+| JavaScript         | Probability calculations and interactive functionality |
+| Python             | Statistical programming and laboratory exercises       |
+| Jupyter Notebook   | Execution of laboratory programs                       |
+| HTML Canvas API    | Discrete distribution graphs                           |
+| SVG                | Continuous probability visualizations                  |
+| Git                | Version control                                        |
+| GitHub             | Repository hosting and project management              |
+| Visual Studio Code | Development environment                                |
+
+## 📁 6. Repository Structure
+
+The repository is organized into interactive applications, laboratory notebooks, and academic documentation.
 
 ```text
 lab/
 │
-├── index1.html(Binomial,Posson,Geometric distributions)
+├── index1.html
+│   └── Binomial, Poisson and Geometric Distributions
 │
-├── index2.html(Normal and exponential distributions)
+├── index2.html
+│   └── Normal, Exponential, Quality Control and CLT
 │
 ├── Lab_Pgm_1_Exercise_Qs.ipynb
+├── Lab_Pgm_2.ipynb
+├── Lab_Pgm_4.ipynb
+├── Lab_Pgm_5.ipynb
+├── Lab_Pgm_6.ipynb
 │
-├── Untitled0.ipynb
+├── Lab_program_1.ipynb
+├── Lab_program_3.ipynb
 │
 ├── Untitled1.ipynb
+├── Untitled5.ipynb
 │
-├── PROBABILITY AND STATISTICS FOR MACHINE LEARNING.docx
+├── PROBABILITY AND STATISTICS FOR
+│   MACHINE LEARNING.docx
 │
 └── README.md
 ```
 
-### File Description
+### File Descriptions
 
-| File | Description |
-|---|---|
-| `index1.html` | Interactive application for Binomial, Poisson, and Geometric distributions. |
-| `index2.html` | Application for Normal and Exponential distributions and manufacturing quality control. |
-| `Lab_Pgm_1_Exercise_Qs.ipynb` | Jupyter Notebook for laboratory exercise questions. |
-| `Untitled0.ipynb` | Additional Jupyter Notebook included in the repository. |
-| `Untitled1.ipynb` | Additional Jupyter Notebook included in the repository. |
-| `PROBABILITY AND STATISTICS FOR MACHINE LEARNING.docx` | Subject-related academic document. |
-| `README.md` | Project documentation and usage instructions. |
+| File                          | Description                                                              |
+| ----------------------------- | ------------------------------------------------------------------------ |
+| `index1.html`                 | Interactive discrete probability distribution application.               |
+| `index2.html`                 | Interactive continuous probability and statistical analysis application. |
+| `Lab_Pgm_1_Exercise_Qs.ipynb` | Laboratory exercise questions and notebook work.                         |
+| `Lab_Pgm_2.ipynb`             | Laboratory programming notebook.                                         |
+| `Lab_Pgm_4.ipynb`             | Laboratory programming notebook.                                         |
+| `Lab_Pgm_5.ipynb`             | Laboratory programming notebook.                                         |
+| `Lab_Pgm_6.ipynb`             | Laboratory programming notebook.                                         |
+| `Lab_program_1.ipynb`         | Additional laboratory programming notebook.                              |
+| `Lab_program_3.ipynb`         | Additional laboratory programming notebook.                              |
+| `Untitled1.ipynb`             | Additional Jupyter Notebook.                                             |
+| `Untitled5.ipynb`             | Additional Jupyter Notebook.                                             |
+| `.docx` document              | Subject-related academic reference document.                             |
+| `README.md`                   | Project overview and documentation.                                      |
 
-## 7. Installation and Execution
+## ▶️ 7. Installation and Execution
 
-The web applications are standalone HTML files and do not require a backend server or package installation.
+### Prerequisites
 
-**Prerequisites**
-
-- A modern web browser (Google Chrome, Microsoft Edge, or Firefox).
+- Python 3.x (for Jupyter Notebook exercises).
+- Jupyter Notebook or JupyterLab.
+- A modern web browser.
 - Visual Studio Code (recommended).
-- Live Server extension (optional).
+- Git (for cloning the repository).
 
-**Steps to run the project**
-
-1. Clone the repository:
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/25ug1byai025-maker/lab.git
 ```
 
-2. Navigate to the project directory:
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd lab
 ```
 
-3. Open the project folder in Visual Studio Code.
+### Step 3: Run the Interactive Web Applications
 
-4. Select the required HTML application:
-   - `index1.html` for discrete distributions.
-   - `probability_distributions_interactive_app.html` for continuous distributions.
+Open the project folder in Visual Studio Code.
 
-5. Open the selected file in a web browser or use the Live Server extension.
+Select the required HTML file:
 
-6. Enter the required parameters and explore the calculations, results, and graphical representations.
+- `index1.html` – Discrete Probability Distributions.
+- `index2.html` – Continuous Probability Distributions.
 
-## 8. Laboratory Applications
+Open the selected file in your browser.
 
-The project demonstrates the use of probability distributions through practical examples.
+You can also use the Live Server extension in Visual Studio Code.
 
-| Application | Probability Model | Practical Context |
-|---|---|---|
-| Defect-count analysis | Binomial | Product quality inspection |
-| Event-count analysis | Poisson | Alert and monitoring systems |
-| First-success analysis | Geometric | Defect detection and repeated attempts |
-| Measurement analysis | Normal | Manufacturing and dimensional quality control |
-| Waiting-time analysis | Exponential | Cloud request inter-arrival times |
+### Step 4: Run Jupyter Notebook Programs
 
-These examples help demonstrate how different probability models can be selected according to the nature of a random experiment.
+Launch Jupyter Notebook:
 
-## 9. Learning Outcomes
+```bash
+jupyter notebook
+```
 
-Through the development and use of these applications, the project provides practical exposure to:
+Open any required `.ipynb` file and execute the cells.
 
-- Understanding discrete and continuous random variables.
-- Implementing mathematical probability formulas programmatically.
-- Applying statistical concepts to real-world engineering examples.
-- Developing interactive web applications using HTML, CSS, and JavaScript.
-- Validating input parameters and handling calculation constraints.
-- Interpreting probability graphs and statistical results.
-- Connecting probability and statistics with applications in Artificial Intelligence and Machine Learning.
+**Note:** The HTML applications can be opened directly in a modern browser. Python and Jupyter are required for the notebook exercises.
 
-## 10. Limitations and Future Enhancements
+## 📚 8. Practical Applications
 
-The project is developed primarily for academic learning and experimentation.
+The project demonstrates how probability distributions can be applied to practical problems.
 
-Potential future improvements include:
+| Application            | Probability Model     | Practical Context             |
+| ---------------------- | --------------------- | ----------------------------- |
+| Success-count analysis | Binomial              | Product inspection            |
+| Event-count analysis   | Poisson               | Monitoring and alert systems  |
+| First-success analysis | Geometric             | Repeated attempts             |
+| Measurement analysis   | Normal                | Manufacturing processes       |
+| Waiting-time analysis  | Exponential           | Event arrival intervals       |
+| Sampling distribution  | Central Limit Theorem | Statistical inference         |
+| Defect analysis        | Normal Distribution   | Manufacturing quality control |
 
-- Adding more probability distributions and statistical models.
-- Providing additional worked examples with detailed mathematical explanations.
-- Improving graph interaction and visualization.
-- Adding downloadable calculation reports.
-- Expanding laboratory exercises and practical case studies.
-- Improving accessibility and responsive functionality.
+## 🎓 9. Learning Outcomes
 
-## 11. Academic Information
+Through these laboratory exercises and interactive applications, the project provides practical experience in:
 
-| Particular | Details |
-|---|---|
-| Subject | Probability and Statistics for Machine Learning |
-| Subject Code | 1BMATAI301 |
-| Project Title | Discrete and Continuous Probability Distributions |
-| Department | Artificial Intelligence and Machine Learning |
-| Semester | III |
-| Project Type | Undergraduate Laboratory Project |
-| Implementation | Web-Based Interactive Applications |
-| Repository | [GitHub – lab](https://github.com/25ug1byai025-maker/lab) |
+- Understanding probability distributions and random variables.
+- Implementing mathematical formulas through programming.
+- Performing statistical calculations using Python and JavaScript.
+- Analysing discrete and continuous probability models.
+- Understanding the relationship between probability and statistical inference.
+- Applying the Central Limit Theorem.
+- Developing interactive statistical applications.
+- Visualizing and interpreting mathematical results.
+- Applying statistical techniques to engineering and machine learning problems.
+
+## 🔮 10. Future Enhancements
+
+Potential improvements to the project include:
+
+- Adding more probability distributions.
+- Expanding statistical analysis capabilities.
+- Introducing additional interactive visualizations.
+- Adding more real-world engineering case studies.
+- Improving the Central Limit Theorem module.
+- Providing downloadable statistical reports.
+- Adding more detailed mathematical explanations.
+- Improving accessibility and responsive design.
+
+## 🏫 11. Academic Information
+
+| Particular     | Details                                                   |
+| -------------- | --------------------------------------------------------- |
+| Subject        | Probability and Statistics for Machine Learning           |
+| Subject Code   | 1BMATAI301                                                |
+| Department     | Artificial Intelligence and Machine Learning              |
+| Semester       | III                                                       |
+| Project Type   | Undergraduate Laboratory Project                          |
+| Implementation | Interactive Web Applications and Jupyter Notebooks        |
+| Repository     | [GitHub – lab](https://github.com/25ug1byai025-maker/lab) |
 
 ---
 
-**Academic Project**
-
-Developed as part of the undergraduate laboratory coursework to explore the mathematical and computational aspects of probability distributions.
-
-*Learning through mathematical implementation, interactive experimentation, and graphical analysis.*
+\<p align="center">   \<strong>Developed as part of the Academic Laboratory Coursework\</strong>   \<br>\<br>   \<em>Learning through mathematical implementation, statistical analysis, programming, and interactive visualization.\</em> \</p>
