@@ -247,9 +247,9 @@ lab/
 ├── index2.html
 │   └── Normal, Exponential, Quality Control and CLT
 │
-├── Lab_Pgm_1_Exercise_Qs.ipynb
+├── Lab_program_1.ipynb
 ├── Lab_Pgm_2.ipynb
-|__ Lab_Pgm_3.ipynb
+|__ Lab_program_3.ipynb
 ├── Lab_Pgm_4.ipynb
 ├── Lab_Pgm_5.ipynb
 ├── Lab_Pgm_6.ipynb
@@ -257,8 +257,8 @@ lab/
 |__ Lab_Pgm_8.ipynb
 |
 │
-├── Lab_program_1.ipynb
-├── Lab_program_3.ipynb
+├── Lab_Pgm_1_Exercise_Qs.ipynb
+|
 │
 ├── Untitled1.ipynb
 ├── Untitled5.ipynb
@@ -281,6 +281,8 @@ lab/
 | `Lab_Pgm_5.ipynb`             | Laboratory programming notebook.                                         |
 | `Lab_Pgm_6.ipynb`             | Laboratory programming notebook.                                         |
 | `Lab_program_1.ipynb`         | Additional laboratory programming notebook.                              |
+| `Lab_Pgm_7.ipynb`             | Laboratory programming notebook.                                         |
+| `Lab_Pgm_8.ipynb`             | Laboratory programming notebook.                                         |
 | `Lab_program_3.ipynb`         | Additional laboratory programming notebook.                              |
 | `Untitled1.ipynb`             | Additional Jupyter Notebook.                                             |
 | `Untitled5.ipynb`             | Additional Jupyter Notebook.                                             |
