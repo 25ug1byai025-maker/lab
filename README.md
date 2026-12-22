@@ -249,9 +249,13 @@ lab/
 │
 ├── Lab_Pgm_1_Exercise_Qs.ipynb
 ├── Lab_Pgm_2.ipynb
+|__ Lab_Pgm_3.ipynb
 ├── Lab_Pgm_4.ipynb
 ├── Lab_Pgm_5.ipynb
 ├── Lab_Pgm_6.ipynb
+|__ Lab_Pgm_7.ipynb
+|__ Lab_Pgm_8.ipynb
+|
 │
 ├── Lab_program_1.ipynb
 ├── Lab_program_3.ipynb
